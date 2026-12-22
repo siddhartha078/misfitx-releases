@@ -1,0 +1,31 @@
+# misfitx · semester file
+# Preset: NITW academic calendar, Spring 2027 (any branch).
+# Only the calendar: Saturdays that follow a weekday, holidays, exam weeks.
+# Import it into your semester: Attendance → Semesters → Import file → Use for <your sem>.
+# Your timetable and subjects stay as they are.
+
+classes: 2026-12-18 to 2027-03-30
+
+[calendar]
+2026-12-19 = mon
+2026-12-25 off Christmas
+2026-12-26 = tue
+2027-01-02 = wed
+2027-01-09 = thu
+2027-01-14 off Makar Sankranti
+2027-01-16 = fri
+2027-01-23 = thu
+2027-01-26 off Republic Day
+2027-01-28 to 2027-01-29 off Mid-sem exams
+2027-02-01 to 2027-02-04 off Mid-sem exams
+2027-02-27 = tue
+2027-03-01 = fri       # Monday runs Friday's classes
+2027-03-05 off Spring Spree
+2027-03-10 off Id-ul-Fitr
+2027-03-13 = thu
+2027-03-20 = wed
+2027-03-23 off Holi
+2027-03-26 off Good Friday
+2027-03-27 = fri Farewell Day
+2027-04-01 to 2027-04-02 off End-sem exams
+2027-04-05 to 2027-04-08 off End-sem exams

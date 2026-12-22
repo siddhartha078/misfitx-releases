@@ -1,0 +1,54 @@
+# misfitx's max · semester file
+# Import it from Attendance → Semesters → Import file. Lines after # are notes.
+# Preset: NITW Civil Engineering, Sem 6, batch A1 (PD on Monday). Spring 2027.
+# Timetable + academic calendar. Download, then Attendance → Semesters → Import file.
+
+semester: Sem 6
+classes: 2026-12-18 to 2027-03-30
+# limit: 75            # left out, so your current limit stays
+
+[timetable]
+mon 10:00 CTPM
+mon 11:05 ARE
+mon 14:00 PE-3
+mon 15:05 PD 2h        # batch A1
+tue 09:00 PE-2
+tue 10:00 PE-3
+tue 14:00 TE Lab 3h
+wed 09:00 FC-2
+wed 10:00 PE-2
+wed 11:05 PE-3
+wed 12:05 CTPM
+thu 09:00 CTPM
+thu 10:00 ARE
+thu 11:05 CES lab 2h
+fri 09:00 ARE
+fri 10:00 PE-2
+fri 11:05 CTPM
+
+# [exams]   ← add this section when the exam timetable is out, one line per subject:
+# 2027-01-28 10:00 CTPM | Mid-sem
+
+[calendar]
+2026-12-19 = mon
+2026-12-25 off Christmas
+2026-12-26 = tue
+2027-01-02 = wed
+2027-01-09 = thu
+2027-01-14 off Makar Sankranti
+2027-01-16 = fri
+2027-01-23 = thu
+2027-01-26 off Republic Day
+2027-01-28 to 2027-01-29 off Mid-sem exams
+2027-02-01 to 2027-02-04 off Mid-sem exams
+2027-02-27 = tue
+2027-03-01 = fri       # Monday runs Friday's classes
+2027-03-05 off Spring Spree
+2027-03-10 off Id-ul-Fitr
+2027-03-13 = thu
+2027-03-20 = wed
+2027-03-23 off Holi
+2027-03-26 off Good Friday
+2027-03-27 = fri Farewell Day
+2027-04-01 to 2027-04-02 off End-sem exams
+2027-04-05 to 2027-04-08 off End-sem exams
