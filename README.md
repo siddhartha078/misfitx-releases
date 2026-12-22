@@ -6,8 +6,8 @@ Latest builds of **misfitx's max** and **misfitx atts**.
 
 | App | Latest APK |
 |---|---|
-| **misfitx's max** · money, tasks, attendance | [max-1.1.5.apk](https://github.com/siddhartha078/misfitx-releases/raw/main/max-1.1.5.apk) |
-| **misfitx atts** · attendance only | [atts-1.0.2.apk](https://github.com/siddhartha078/misfitx-releases/raw/main/atts-1.0.2.apk) |
+| **misfitx's max** · money, tasks, attendance | [max-1.1.6.apk](https://github.com/siddhartha078/misfitx-releases/raw/main/max-1.1.6.apk) |
+| **misfitx atts** · attendance only | [atts-1.0.3.apk](https://github.com/siddhartha078/misfitx-releases/raw/main/atts-1.0.3.apk) |
 
 Install over your current version; your data stays. Android 8+ (64-bit).
 Past versions: [Releases](https://github.com/siddhartha078/misfitx-releases/releases).
@@ -28,5 +28,5 @@ Want your section here? Send your timetable and it gets added as a preset.
 
 ## Updates
 
-Once installed, the apps update themselves: **Settings → All data → App updates**.
+Once installed, the apps check for updates themselves: **Settings → All data → App updates**. Tapping Update downloads the APK and opens Android's installer to finish.
 They read `max.json` / `atts.json` here and download the APK next to it.

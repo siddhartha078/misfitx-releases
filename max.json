@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
-  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/max-1.1.5.apk",
-  "sha256": "58990e6b926d2e631c1edd4724559aa2b721c0624cdc1fb1cc727e6576d29eff",
-  "size": 33286682,
-  "notes": "• Notes for each subject: typed notes with checklists, PDFs, photos\n• Built-in PDF viewer that remembers your page (or use your PDF app, in Settings)\n• Share PDFs and photos into the app from WhatsApp, Files, Drive\n• Search notes across subjects; Notes button on exam banners\n• Backups include your note files (.zip)",
+  "versionCode": 8,
+  "versionName": "1.1.6",
+  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/max-1.1.6.apk",
+  "sha256": "8da392d747223184eff1121a7ed1df965d35bfd31f6395c5ed53d8bad6c2c0f7",
+  "size": 33286666,
+  "notes": "• Updates now open Android’s own installer: tap Update there\n• Notes for each subject: typed notes with checklists, PDFs, photos\n• Built-in PDF viewer that remembers your page\n• Share PDFs and photos into the app; search notes across subjects\n• Backups include your note files (.zip)",
   "date": "2026-12-22"
 }

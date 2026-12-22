@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/atts-1.0.2.apk",
-  "sha256": "fd72e356ffb0124e148dd33e4be7827f50b3da8cccf81ce9e19fcc76861b7f1b",
-  "size": 33286682,
-  "notes": "• Notes for each subject: typed notes with checklists, PDFs, photos\n• Built-in PDF viewer that remembers your page (or use your PDF app, in Settings)\n• Share PDFs and photos into the app from WhatsApp, Files, Drive\n• Search notes across subjects; Notes button on exam banners\n• Backups include your note files (.zip)\n• Settings → Features: turn notes, calendar and exams on or off\n• Widget: turn off the Exams tab for classes only\n• Battery steps for Samsung, vivo, OnePlus, Xiaomi and others",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/atts-1.0.3.apk",
+  "sha256": "eb2d32f404475b8f88ff5d0bd26dd8761317c14b4e912f454d2fcd816938fd64",
+  "size": 33286666,
+  "notes": "• Updates now open Android’s own installer: tap Update there\n• Notes for each subject: typed notes with checklists, PDFs, photos\n• Built-in PDF viewer that remembers your page\n• Share PDFs and photos into the app; search notes across subjects\n• Backups include your note files (.zip)\n• Settings → Features: notes, calendar, exams on or off\n• Widget: Exams tab can be turned off\n• Battery steps for Samsung, vivo, OnePlus, Xiaomi and others",
   "date": "2026-12-22"
 }
