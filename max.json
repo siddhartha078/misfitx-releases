@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
-  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/max-1.1.4.apk",
-  "sha256": "56784a6847b9a62bd8a78fbef94b2d109346f90e1d489eb853216d5da2144e00",
-  "size": 24912521,
-  "notes": "• Widgets count down the class that's on and free time between classes\n• Free time only counts between classes now\n• App updates in Settings → All data",
-  "date": "2026-12-21"
+  "versionCode": 7,
+  "versionName": "1.1.5",
+  "url": "https://raw.githubusercontent.com/siddhartha078/misfitx-releases/main/max-1.1.5.apk",
+  "sha256": "58990e6b926d2e631c1edd4724559aa2b721c0624cdc1fb1cc727e6576d29eff",
+  "size": 33286682,
+  "notes": "• Notes for each subject: typed notes with checklists, PDFs, photos\n• Built-in PDF viewer that remembers your page (or use your PDF app, in Settings)\n• Share PDFs and photos into the app from WhatsApp, Files, Drive\n• Search notes across subjects; Notes button on exam banners\n• Backups include your note files (.zip)",
+  "date": "2026-12-22"
 }
